@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <style>
+        /* Cores e Estilo Geral */
+        :root {
+            --verde-principal: #2E7D32;
+            --verde-claro: #E8F5E9;
+            --azul-principal: #1565C0;
+            --azul-escuro: #0D47A1;
+            --texto-escuro: #263238;
+            --branco: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--texto-escuro);
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            background: linear-gradient(135deg, var(--verde-principal), var(--azul-principal));
+            color: var(--branco);
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: var(--azul-escuro);
+            display: flex;
+            justify-content: center;
+            padding: 0.5rem;
+        }
+
+        nav a {
+            color: var(--branco);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            margin: 0 0.5rem;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--verde-principal);
+        }
+
+        /* Conteúdo Principal */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background-color: var(--branco);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--verde-principal);
+        }
+
+        section#faep {
+            border-left-color: var(--azul-principal);
+        }
+
+        h2 {
+            color: var(--azul-principal);
+            margin-top: 0;
+        }
+
+        /* Estilo do Quiz */
+        .quiz-container {
+            background-color: var(--verde-claro);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .question {
+            font-weight: bold;
+            margin-bottom: 1rem;
+            color: var(--verde-principal);
+        }
+
+        .options label {
+            display: block;
+            background: var(--branco);
+            padding: 0.8rem;
+            margin-bottom: 0.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            border: 1px solid #ddd;
+            transition: 0.2s;
+        }
+
+        .options label:hover {
+            background-color: #e3f2fd;
+            border-color: var(--azul-principal);
+        }
+
+        .options input {
+            margin-right: 10px;
+        }
+
+        button {
+            background-color: var(--azul-principal);
+            color: var(--branco);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: var(--azul-escuro);
+        }
+
+        #resultado {
+            margin-top: 1rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--texto-escuro);
+            color: var(--branco);
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>O equilíbrio perfeito entre a produção de alimentos e a preservação do meio ambiente</p>
+    </header>
+
+    <nav>
+        <a href="#equilibrio">O Equilíbrio</a>
+        <a href="#faep">FAEP</a>
+        <a href="#quiz">Desafio Quiz</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="equilibrio">
+            <h2>Produção e Meio Ambiente</h2>
+            <p>O grande desafio do século XXI é alimentar uma população mundial em constante crescimento de forma responsável. O <strong>Agro Forte e Sustentável</strong> prova que é possível aumentar a produtividade no campo utilizando tecnologias poupa-terra, agricultura de precisão, plantio direto e manejo correto da água.</p>
+            <p>Preservar os recursos naturais não é um obstáculo para o produtor, mas sim a garantia de que a sua terra continuará fértil e produtiva para as próximas gerações.</p>
+        </section>
+
+        <section id="faep">
+            <h2>O Papel da FAEP</h2>
+            <p>A <strong>Federação da Agricultura do Estado do Paraná (FAEP)</strong> desempenha um papel fundamental nessa jornada. Através de capacitações, assistência técnica e forte representatividade, a FAEP orienta os produtores rurais paranaenses a adotarem práticas inovadoras e sustentáveis.</p>
+            <p>Por meio do SENAR-PR, milhares de trabalhadores e produtores têm acesso gratuito a cursos sobre energias renováveis, gestão ambiental, código florestal e técnicas modernas de cultivo que protegem a biodiversidade.</p>
+        </section>
+
+        <section id="quiz">
+            <h2>Quiz Sustentável</h2>
+            <p>Teste seus conhecimentos sobre o agro sustentável e veja se você está pronto para o futuro!</p>
+            
+            <div class="quiz-container">
+                <div id="quiz-content">
+                    <div class="question">1. Qual das alternativas abaixo é uma prática do agro sustentável?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q1" value="errado"> Uso descontrolado de água</label>
+                        <label><input type="radio" name="q1" value="correto"> Sistema de Plantio Direto e rotação de culturas</label>
+                        <label><input type="radio" name="q1" value="errado"> Desmatamento de áreas protegidas</label>
+                    </div>
+                    <br>
+                    <div class="question">2. Quem promove cursos gratuitos de capacitação sustentável para o produtor no Paraná?</div>
+                    <div class="options">
+                        <label><input type="radio" name="q2" value="correto"> FAEP / SENAR-PR</label>
+                        <label><input type="radio" name="q2" value="errado"> Empresas estrangeiras de tecnologia de jogos</label>
+                        <label><input type="radio" name="q2" value="errado"> Nenhuma instituição apoia o produtor</label>
+                    </div>
+                    
+                    <br>
+                    <button onclick="calcularResultado()">Enviar Respostas</button>
+                </div>
+                <div id="resultado"></div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Agro Forte, Futuro Sustentável. Desenvolvido com orgulho.</p>
+    </footer>
+
+    <script>
+        function calcularResultado() {
+            let acertos = 0;
+            const q1 = document.querySelector('input[name="q1"]:checked');
+            const q2 = document.querySelector('input[name="q2"]:checked');
+
+            if (!q1 || !q2) {
+                document.getElementById('resultado').innerHTML = "<span style='color: red;'>Por favor, responda todas as perguntas!</span>";
+                return;
+            }
+
+            if (q1.value === "correto") acertos++;
+            if (q2.value === "correto") acertos++;
+
+            const resultadoDiv = document.getElementById('resultado');
+            if (acertos === 2) {
+                resultadoDiv.innerHTML = `<span style='color: var(--verde-principal);'>🎉 Incrível! Você acertou ${acertos}/2. Você entende tudo de agro sustentável!</span>`;
+            } else {
+                resultadoDiv.innerHTML = `<span style='color: var(--azul-principal);'>Bom esforço! Você acertou ${acertos}/2. Continue estudando o nosso agro!</span>`;
+            }
+        }
+    </script>
+</body>
+</html>
